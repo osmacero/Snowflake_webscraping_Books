@@ -1,0 +1,42 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# VS Code / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+
+# Local Snowflake configuration
+.snowsql/
+snowflake_connections.toml
+connections.toml
+
+# Logs / temporary files
+*.log
+*.tmp
+*.temp
+~$*
+
+# Build artifacts
+build/
+dist/
